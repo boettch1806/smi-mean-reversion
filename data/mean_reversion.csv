@@ -1,51 +1,51 @@
 ticker,name,index,sector,last_date,close,rsi,sma200,dist200,z,vol1y,vol5y,rev_days,halflife,episodes,hitrate,obs,score,sig,stale
-NESN.SW,Nestlé,SMI,Nahrungsmittel,2026-12-22,85.91,49.1,80.86,6.25,1.55,21.7,18.5,58.0,32.0,14.0,93.0,1532,-39.0,kein Signal,False
-NOVN.SW,Novartis,SMI,Pharma,2026-12-22,129.6,48.7,123.09,5.29,0.23,23.7,19.7,39.0,26.0,19.0,100.0,1532,-4.0,kein Signal,False
+NESN.SW,Nestlé,SMI,Nahrungsmittel,2026-12-23,86.81,53.5,80.89,7.32,1.73,21.7,18.5,58.0,32.0,14.0,93.0,1532,-50.0,kein Signal,False
+NOVN.SW,Novartis,SMI,Pharma,2026-12-23,130.76,52.0,123.14,6.19,0.38,23.8,19.7,39.0,26.0,19.0,100.0,1532,-13.0,kein Signal,False
 ROG.SW,Roche GS,SMI,Pharma,2026-04-13,317.2,44.2,298.55,6.25,0.73,24.4,20.2,106.0,73.0,8.0,88.0,1328,-11.0,kein Signal,True
-ABBN.SW,ABB,SMI,Industrie,2026-12-22,69.22,50.8,76.58,-9.61,-1.48,31.3,26.3,111.0,70.0,6.0,83.0,1532,37.0,kein Signal,False
-UBSG.SW,UBS Group,SMI,Banken,2026-12-22,37.52,47.1,38.62,-2.85,-1.07,24.9,29.2,59.0,36.0,13.0,92.0,1532,32.0,kein Signal,False
-CFR.SW,Richemont,SMI,Luxus,2026-12-22,166.2,42.7,170.89,-2.74,-0.45,30.7,33.6,62.0,44.0,13.0,100.0,1532,22.0,kein Signal,False
-ZURN.SW,Zurich Insurance,SMI,Versicherung,2026-12-22,684.8,69.7,593.76,15.33,2.06,18.1,17.6,52.0,33.0,16.0,94.0,1532,-81.0,Verkaufssignal,False
-HOLN.SW,Holcim,SMI,Baustoffe,2026-12-22,71.88,42.1,71.53,0.49,-0.16,29.5,39.0,69.0,35.0,10.0,100.0,1532,15.0,kein Signal,False
-SREN.SW,Swiss Re,SMI,Versicherung,2026-12-22,150.15,51.0,136.72,9.82,0.59,20.5,22.9,81.0,60.0,9.0,89.0,1532,-17.0,kein Signal,False
-LONN.SW,Lonza,SMI,Life Science,2026-12-22,708.2,70.1,565.37,25.26,1.74,21.9,29.5,131.0,88.0,6.0,83.0,1532,-73.0,Verkaufssignal,False
-SCMN.SW,Swisscom,SMI,Telekom,2026-12-22,723.5,63.5,662.27,9.25,1.09,18.9,15.8,79.0,61.0,10.0,90.0,1532,-47.0,kein Signal,False
-GIVN.SW,Givaudan,SMI,Chemie,2026-12-22,4229.0,57.2,3356.41,26.0,1.97,24.9,23.8,152.0,122.0,6.0,83.0,1532,-61.0,Beobachtung Verkauf,False
-ALC.SW,Alcon,SMI,Medtech,2026-12-22,67.16,66.3,57.49,16.82,1.99,27.5,25.4,71.0,43.0,11.0,91.0,1532,-75.0,Verkaufssignal,False
-SIKA.SW,Sika,SMI,Baustoffe,2026-12-22,192.65,52.8,168.91,14.05,1.41,31.1,29.1,84.0,67.0,9.0,89.0,1532,-41.0,kein Signal,False
-AMRZ.SW,Amrize,SMI,Baustoffe,2026-12-22,38.94,73.6,38.49,1.17,,33.5,35.5,,,,,381,,kein Score,False
-SLHN.SW,Swiss Life,SMI,Versicherung,2026-12-22,979.2,55.8,914.26,7.1,0.28,16.9,19.7,56.0,44.0,9.0,100.0,1532,-15.0,kein Signal,False
-KNIN.SW,Kühne+Nagel,SMI,Logistik,2026-12-22,216.3,41.5,204.99,5.52,0.72,28.8,28.0,103.0,61.0,8.0,88.0,1532,-7.0,kein Signal,False
-GEBN.SW,Geberit,SMI,Industrie,2026-12-22,577.0,48.9,545.86,5.7,0.72,21.7,23.8,123.0,72.0,7.0,100.0,1532,-17.0,kein Signal,False
-PGHN.SW,Partners Group,SMI,Private Markets,2026-12-22,591.8,41.6,714.89,-17.22,-0.78,35.4,32.2,110.0,77.0,6.0,83.0,1532,32.0,kein Signal,False
-LOGN.SW,Logitech,SMI,Technologie,2026-12-22,84.6,53.7,82.04,3.12,0.28,36.9,35.4,83.0,58.0,9.0,100.0,1532,-12.0,kein Signal,False
-STMN.SW,Straumann,SMIM,Medtech,2026-12-22,118.0,69.4,96.6,22.15,1.8,30.3,35.4,66.0,55.0,11.0,91.0,1532,-74.0,Verkaufssignal,False
-SDZ.SW,Sandoz,SMIM,Pharma,2026-12-22,83.32,52.9,70.84,17.62,0.24,30.0,31.6,43.0,28.0,7.0,100.0,808,-10.0,kein Signal,False
-VACN.SW,VAT Group,SMIM,Halbleiter,2026-12-22,469.4,38.6,592.07,-20.72,-1.19,42.6,40.3,137.0,99.0,7.0,86.0,1532,47.0,kein Signal,False
-SGSN.SW,SGS,SMIM,Dienstleistungen,2026-12-22,106.4,65.0,93.85,13.37,1.63,17.0,20.5,101.0,63.0,8.0,88.0,1532,-63.0,Beobachtung Verkauf,False
-LISN.SW,Lindt & Sprüngli N,SMIM,Nahrungsmittel,2026-12-22,86900.0,54.9,93969.0,-7.52,-0.71,25.0,20.8,74.0,53.0,7.0,86.0,1532,12.0,kein Signal,False
-LISP.SW,Lindt & Sprüngli PS,SMIM,Nahrungsmittel,2026-12-22,8380.0,52.8,9125.42,-8.17,-0.71,27.1,22.4,54.0,51.0,9.0,89.0,1532,15.0,kein Signal,False
-BAER.SW,Julius Bär,SMIM,Banken,2026-12-22,62.6,47.6,67.75,-7.6,-0.73,27.4,29.8,99.0,52.0,8.0,88.0,1532,22.0,kein Signal,False
-SCHP.SW,Schindler PS,SMIM,Industrie,2026-12-22,302.4,56.7,271.89,11.22,0.92,21.8,22.3,235.0,94.0,5.0,80.0,1532,-33.0,kein Signal,False
-SCHN.SW,Schindler N,SMIM,Industrie,2026-12-22,293.5,58.2,263.24,11.5,0.95,21.7,22.2,238.0,94.0,5.0,80.0,1532,-36.0,kein Signal,False
-RO.SW,Roche N,SMIM,Pharma,2026-12-22,415.2,57.5,360.12,15.29,1.44,22.6,22.3,88.0,78.0,9.0,89.0,1532,-48.0,kein Signal,False
-ADEN.SW,Adecco,SMIM,Personal,2026-12-22,26.04,58.5,20.96,24.24,1.96,43.7,36.2,81.0,65.0,10.0,90.0,1532,-63.0,Beobachtung Verkauf,False
-SPSN.SW,Swiss Prime Site,SMIM,Immobilien,2026-12-22,133.0,53.6,130.41,1.99,-0.07,14.6,15.7,132.0,63.0,6.0,100.0,1532,-3.0,kein Signal,False
-SIGN.SW,SIG Group,SMIM,Verpackung,2026-12-22,16.1,62.5,13.5,19.26,1.42,38.7,33.2,55.0,90.0,8.0,88.0,1532,-54.0,kein Signal,False
-UHR.SW,Swatch Group,SMIM,Luxus,2026-12-22,219.8,62.9,190.95,15.11,1.38,34.2,31.3,105.0,60.0,8.0,88.0,1532,-54.0,kein Signal,False
-HBAN.SW,Helvetia Baloise,SMIM,Versicherung,2026-12-22,231.0,61.0,213.3,8.3,0.29,18.3,19.9,69.0,59.0,11.0,100.0,1532,-23.0,kein Signal,False
-PSPN.SW,PSP Swiss Property,SMIM,Immobilien,2026-12-22,147.5,44.4,148.73,-0.83,-0.45,13.6,16.0,84.0,44.0,9.0,100.0,1532,20.0,kein Signal,False
-TEMN.SW,Temenos,SMIM,Software,2026-12-22,71.6,43.1,71.56,0.06,0.37,36.2,43.2,77.0,45.0,10.0,90.0,1532,0.0,kein Signal,False
-BARN.SW,Barry Callebaut,SMIM,Nahrungsmittel,2026-12-22,1334.0,63.9,1183.69,12.7,1.2,34.4,31.2,140.0,80.0,5.0,80.0,1532,-51.0,kein Signal,False
-GF.SW,Georg Fischer,SMIM,Industrie,2026-12-22,59.25,50.6,50.5,17.33,1.36,30.4,29.8,95.0,79.0,9.0,89.0,1532,-36.0,kein Signal,False
-EMSN.SW,EMS-Chemie,SMIM,Chemie,2026-12-22,787.0,36.3,754.97,4.24,0.51,20.3,21.9,75.0,87.0,9.0,89.0,1532,6.0,kein Signal,False
-BEAN.SW,Belimo,SMIM,Industrie,2026-12-22,811.0,58.8,792.28,2.36,-0.06,41.0,34.7,74.0,57.0,9.0,100.0,1532,-11.0,kein Signal,False
-GALE.SW,Galenica,SMIM,Gesundheit,2026-12-22,85.9,42.0,86.15,-0.29,-0.4,15.8,17.3,52.0,34.0,13.0,100.0,1532,22.0,kein Signal,False
-AVOL.SW,Avolta,SMIM,Detailhandel,2026-12-22,46.42,43.4,47.39,-2.05,-0.1,30.4,31.0,70.0,49.0,11.0,100.0,1532,12.0,kein Signal,False
-FHZN.SW,Flughafen Zürich,SMIM,Infrastruktur,2026-12-22,202.2,39.2,223.46,-9.51,-1.83,23.1,20.6,50.0,39.0,14.0,93.0,1532,63.0,Beobachtung Kauf,False
-CLN.SW,Clariant,SMIM,Chemie,2026-12-22,9.99,42.9,9.09,9.96,1.2,36.7,30.9,87.0,61.0,7.0,86.0,1532,-21.0,kein Signal,False
-GALD.SW,Galderma,SMIM,Pharma,2026-12-22,183.05,43.7,170.19,7.56,-0.71,28.7,32.3,69.0,31.0,5.0,100.0,690,27.0,kein Signal,False
-SOON.SW,Sonova,SMIM,Medtech,2026-12-22,313.8,69.7,230.0,36.43,2.41,26.4,28.7,102.0,117.0,8.0,88.0,1532,-90.0,Verkaufssignal deutlich,False
-SQN.SW,Swissquote,SMIM,Banken,2026-12-22,33.02,48.4,38.3,-13.79,-1.01,33.7,35.7,180.0,108.0,5.0,80.0,1532,29.0,kein Signal,False
-ACLN.SW,Accelleron,SMIM,Industrie,2026-12-22,70.25,59.5,74.92,-6.23,-1.55,37.4,33.4,95.0,72.0,5.0,80.0,1062,27.0,kein Signal,False
-SUNN.SW,Sunrise,SMIM,Telekom,2026-12-22,40.22,52.3,42.45,-5.25,-0.57,22.7,23.9,33.0,21.0,7.0,86.0,526,12.0,kein Signal,False
+ABBN.SW,ABB,SMI,Industrie,2026-12-23,70.1,54.0,76.6,-8.49,-1.37,31.3,26.3,111.0,69.0,6.0,83.0,1532,30.0,kein Signal,False
+UBSG.SW,UBS Group,SMI,Banken,2026-12-23,37.8,49.6,38.66,-2.22,-1.0,24.9,29.2,59.0,36.0,13.0,92.0,1532,27.0,kein Signal,False
+CFR.SW,Richemont,SMI,Luxus,2026-12-23,167.0,44.1,171.01,-2.34,-0.41,30.7,33.6,62.0,44.0,13.0,100.0,1532,19.0,kein Signal,False
+ZURN.SW,Zurich Insurance,SMI,Versicherung,2026-12-23,694.6,73.3,594.58,16.82,2.3,18.2,17.6,52.0,34.0,16.0,94.0,1532,-92.0,Verkaufssignal deutlich,False
+HOLN.SW,Holcim,SMI,Baustoffe,2026-12-23,73.14,48.2,71.57,2.19,-0.03,29.6,39.0,75.0,36.0,9.0,100.0,1532,3.0,kein Signal,False
+SREN.SW,Swiss Re,SMI,Versicherung,2026-12-23,151.6,53.9,136.84,10.79,0.69,20.5,23.0,81.0,60.0,9.0,89.0,1532,-23.0,kein Signal,False
+LONN.SW,Lonza,SMI,Life Science,2026-12-23,715.0,73.4,566.5,26.21,1.79,22.0,29.5,131.0,88.0,6.0,83.0,1532,-79.0,Verkaufssignal,False
+SCMN.SW,Swisscom,SMI,Telekom,2026-12-23,728.5,65.3,662.34,9.99,1.2,18.9,15.8,79.0,62.0,10.0,90.0,1532,-53.0,kein Signal,False
+GIVN.SW,Givaudan,SMI,Chemie,2026-12-23,4233.0,57.6,3363.84,25.84,1.95,24.9,23.8,152.0,121.0,6.0,83.0,1532,-61.0,Beobachtung Verkauf,False
+ALC.SW,Alcon,SMI,Medtech,2026-12-23,67.64,67.8,57.51,17.61,2.07,27.5,25.4,76.0,43.0,10.0,90.0,1532,-79.0,Verkaufssignal,False
+SIKA.SW,Sika,SMI,Baustoffe,2026-12-23,194.8,55.9,169.18,15.14,1.48,31.2,29.1,84.0,67.0,9.0,89.0,1532,-47.0,kein Signal,False
+AMRZ.SW,Amrize,SMI,Baustoffe,2026-12-23,39.48,76.0,38.46,2.65,,33.5,35.5,,,,,382,,kein Score,False
+SLHN.SW,Swiss Life,SMI,Versicherung,2026-12-23,992.4,60.1,915.06,8.45,0.45,16.9,19.7,56.0,43.0,9.0,100.0,1532,-26.0,kein Signal,False
+KNIN.SW,Kühne+Nagel,SMI,Logistik,2026-12-23,217.5,43.6,205.22,5.98,0.76,28.8,28.0,103.0,62.0,8.0,88.0,1532,-11.0,kein Signal,False
+GEBN.SW,Geberit,SMI,Industrie,2026-12-23,581.8,52.4,545.95,6.57,0.8,21.7,23.8,123.0,72.0,7.0,100.0,1532,-24.0,kein Signal,False
+PGHN.SW,Partners Group,SMI,Private Markets,2026-12-23,590.0,40.9,713.81,-17.34,-0.79,35.3,32.2,111.0,77.0,6.0,83.0,1532,33.0,kein Signal,False
+LOGN.SW,Logitech,SMI,Technologie,2026-12-23,85.54,55.9,82.11,4.18,0.35,36.8,35.4,83.0,58.0,9.0,100.0,1532,-17.0,kein Signal,False
+STMN.SW,Straumann,SMIM,Medtech,2026-12-23,118.7,70.6,96.77,22.66,1.83,30.3,35.4,66.0,55.0,11.0,91.0,1532,-76.0,Verkaufssignal,False
+SDZ.SW,Sandoz,SMIM,Pharma,2026-12-23,84.66,57.1,70.96,19.31,0.41,30.0,31.6,43.0,28.0,7.0,100.0,809,-21.0,kein Signal,False
+VACN.SW,VAT Group,SMIM,Halbleiter,2026-12-23,472.0,39.9,591.85,-20.25,-1.16,42.6,40.2,137.0,98.0,7.0,86.0,1532,44.0,kein Signal,False
+SGSN.SW,SGS,SMIM,Dienstleistungen,2026-12-23,106.95,66.9,93.93,13.86,1.68,17.0,20.5,101.0,63.0,8.0,88.0,1532,-67.0,Beobachtung Verkauf,False
+LISN.SW,Lindt & Sprüngli N,SMIM,Nahrungsmittel,2026-12-23,86400.0,52.6,93844.0,-7.93,-0.76,25.0,20.8,74.0,52.0,7.0,86.0,1532,16.0,kein Signal,False
+LISP.SW,Lindt & Sprüngli PS,SMIM,Nahrungsmittel,2026-12-23,8360.0,51.9,9113.58,-8.27,-0.72,27.1,22.4,54.0,50.0,9.0,89.0,1532,16.0,kein Signal,False
+BAER.SW,Julius Bär,SMIM,Banken,2026-12-23,63.28,50.7,67.76,-6.61,-0.64,27.4,29.8,99.0,52.0,8.0,88.0,1532,16.0,kein Signal,False
+SCHP.SW,Schindler PS,SMIM,Industrie,2026-12-23,303.8,58.8,272.05,11.67,0.95,21.8,22.3,235.0,95.0,5.0,80.0,1532,-37.0,kein Signal,False
+SCHN.SW,Schindler N,SMIM,Industrie,2026-12-23,294.5,60.1,263.41,11.8,0.98,21.7,22.2,238.0,94.0,5.0,80.0,1532,-40.0,kein Signal,False
+RO.SW,Roche N,SMIM,Pharma,2026-12-23,418.6,60.7,360.51,16.11,1.51,22.5,22.2,88.0,78.0,9.0,89.0,1532,-54.0,kein Signal,False
+ADEN.SW,Adecco,SMIM,Personal,2026-12-23,25.92,57.1,20.99,23.49,1.92,43.7,36.2,81.0,64.0,10.0,90.0,1532,-60.0,Beobachtung Verkauf,False
+SPSN.SW,Swiss Prime Site,SMIM,Immobilien,2026-12-23,133.8,57.4,130.38,2.62,0.02,14.7,15.7,131.0,64.0,6.0,100.0,1532,-11.0,kein Signal,False
+SIGN.SW,SIG Group,SMIM,Verpackung,2026-12-23,16.03,60.4,13.52,18.57,1.38,38.7,33.2,55.0,90.0,8.0,88.0,1532,-50.0,kein Signal,False
+UHR.SW,Swatch Group,SMIM,Luxus,2026-12-23,219.6,62.6,191.19,14.86,1.36,34.2,31.3,105.0,60.0,8.0,88.0,1532,-53.0,kein Signal,False
+HBAN.SW,Helvetia Baloise,SMIM,Versicherung,2026-12-23,233.6,64.5,213.52,9.4,0.42,18.3,19.9,69.0,59.0,11.0,100.0,1532,-31.0,kein Signal,False
+PSPN.SW,PSP Swiss Property,SMIM,Immobilien,2026-12-23,147.4,44.0,148.66,-0.85,-0.46,13.5,16.0,84.0,44.0,9.0,100.0,1532,20.0,kein Signal,False
+TEMN.SW,Temenos,SMIM,Software,2026-12-23,72.1,44.8,71.55,0.77,0.41,36.2,43.2,77.0,45.0,10.0,90.0,1532,-3.0,kein Signal,False
+BARN.SW,Barry Callebaut,SMIM,Nahrungsmittel,2026-12-23,1339.0,64.9,1183.71,13.12,1.23,34.4,31.2,140.0,81.0,5.0,80.0,1532,-53.0,kein Signal,False
+GF.SW,Georg Fischer,SMIM,Industrie,2026-12-23,60.0,53.9,50.59,18.6,1.44,30.4,29.8,95.0,79.0,9.0,89.0,1532,-43.0,kein Signal,False
+EMSN.SW,EMS-Chemie,SMIM,Chemie,2026-12-23,787.0,36.3,755.84,4.12,0.5,20.3,21.9,75.0,87.0,9.0,89.0,1532,6.0,kein Signal,False
+BEAN.SW,Belimo,SMIM,Industrie,2026-12-23,819.5,60.7,792.8,3.37,0.01,41.0,34.7,73.0,56.0,9.0,100.0,1532,-15.0,kein Signal,False
+GALE.SW,Galenica,SMIM,Gesundheit,2026-12-23,86.6,46.3,86.12,0.56,-0.24,15.8,17.3,52.0,34.0,13.0,100.0,1532,11.0,kein Signal,False
+AVOL.SW,Avolta,SMIM,Detailhandel,2026-12-23,46.76,46.1,47.38,-1.31,-0.04,30.3,31.0,70.0,50.0,11.0,100.0,1532,6.0,kein Signal,False
+FHZN.SW,Flughafen Zürich,SMIM,Infrastruktur,2026-12-23,203.6,42.8,223.28,-8.81,-1.72,23.1,20.6,50.0,39.0,14.0,93.0,1532,55.0,Beobachtung Kauf,False
+CLN.SW,Clariant,SMIM,Chemie,2026-12-23,10.01,43.4,9.1,10.0,1.2,36.6,30.9,87.0,61.0,7.0,86.0,1532,-22.0,kein Signal,False
+GALD.SW,Galderma,SMIM,Pharma,2026-12-23,184.65,46.2,170.36,8.39,-0.63,28.6,32.2,69.0,31.0,5.0,100.0,691,22.0,kein Signal,False
+SOON.SW,Sonova,SMIM,Medtech,2026-12-23,316.4,71.7,230.61,37.2,2.44,26.5,28.7,102.0,119.0,8.0,88.0,1532,-94.0,Verkaufssignal deutlich,False
+SQN.SW,Swissquote,SMIM,Banken,2026-12-23,33.3,50.5,38.26,-12.96,-0.97,33.7,35.7,180.0,107.0,5.0,80.0,1532,25.0,kein Signal,False
+ACLN.SW,Accelleron,SMIM,Industrie,2026-12-23,71.35,62.9,74.95,-4.8,-1.43,37.4,33.4,95.0,71.0,5.0,80.0,1063,19.0,kein Signal,False
+SUNN.SW,Sunrise,SMIM,Telekom,2026-12-23,40.26,52.6,42.42,-5.09,-0.54,22.7,23.9,33.0,21.0,7.0,86.0,527,10.0,kein Signal,False
